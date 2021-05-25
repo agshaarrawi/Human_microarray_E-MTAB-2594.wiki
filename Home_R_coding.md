@@ -1,5 +1,5 @@
 Welcome to the Human_microarray_E-MTAB-2594 wiki!
-``
+```
 ### this code is to help Mostafa from FB in doing the analysis for the micorarray  E-MTAB-2594 on ArrayExpress ###
 ### our Goal is to generate the "expression data set" "Log2fold change and p values" ###
 ## following https://www.bioconductor.org/packages/release/bioc/vignettes/ArrayExpress/inst/doc/ArrayExpress.pdf ###
@@ -93,4 +93,4 @@ keys= head(keys(hugene10sttranscriptcluster.db))
 select(hugene10sttranscriptcluster.db, keys=keys, columns = c("ACCNUM","PROBEID","ENTREZID","PMID",""))
 
 ?select
-``
+```
